@@ -16,21 +16,24 @@
 class Solution {
     public TreeNode balanceBST(TreeNode root) {
         List<Integer> list=new ArrayList<>();
-        getSorted(list,root);
-        return balancedBST(list,0,list.size()-1);
+
+        helper(root,list);
+
+        return balanced(list,0,list.size()-1);
     }
-    public void getSorted(List<Integer> l,TreeNode root){
-        if(root==null) return;
-        getSorted(l,root.left);
-        l.add(root.val);
-        getSorted(l,root.right);
+    public void helper(TreeNode node,List<Integer> list){
+        if(node==null) return;
+        helper(node.left,list);
+        list.add(node.val);
+        helper(node.right,list);
     }
-    public TreeNode balancedBST(List<Integer> l,int st,int end){
-        if(st > end) return null;
-        int mid=st+(end-st)/2;
-        TreeNode node=new TreeNode(l.get(mid));
-        node.left=balancedBST(l,st,mid-1);
-        node.right=balancedBST(l,mid+1,end);
-        return node;
+
+    public TreeNode balanced(List<Integer> list,int st,int end){
+        if(st>end) return null;
+        int mid=(st+end)/2;
+        TreeNode root=new TreeNode(list.get(mid));
+        root.left=balanced(list,st,mid-1);
+        root.right=balanced(list,mid+1,end);
+        return root;
     }
 }
