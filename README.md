@@ -41,6 +41,7 @@ Solving DSA problems daily
 | [0219-contains-duplicate-ii](https://github.com/Ashu0378/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0221-maximal-square](https://github.com/Ashu0378/Leetcode/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/Ashu0378/Leetcode/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Ashu0378/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Ashu0378/Leetcode/tree/master/0260-single-number-iii) |
 | [0289-game-of-life](https://github.com/Ashu0378/Leetcode/tree/master/0289-game-of-life) |
@@ -188,6 +189,7 @@ Solving DSA problems daily
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Ashu0378/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Ashu0378/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Ashu0378/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Ashu0378/Leetcode/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/Ashu0378/Leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -723,6 +725,7 @@ Solving DSA problems daily
 | [0075-sort-colors](https://github.com/Ashu0378/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Ashu0378/Leetcode/tree/master/0179-largest-number) |
+| [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Ashu0378/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Ashu0378/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Ashu0378/Leetcode/tree/master/0414-third-maximum-number) |
@@ -854,6 +857,7 @@ Solving DSA problems daily
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Ashu0378/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Ashu0378/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0811-subdomain-visit-count](https://github.com/Ashu0378/Leetcode/tree/master/0811-subdomain-visit-count) |
@@ -1373,4 +1377,5 @@ Solving DSA problems daily
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
