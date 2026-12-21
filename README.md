@@ -9,6 +9,7 @@ Solving DSA problems daily
 | [0001-two-sum](https://github.com/Ashu0378/Leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Ashu0378/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Ashu0378/Leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Ashu0378/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ashu0378/Leetcode/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Ashu0378/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/Ashu0378/Leetcode/tree/master/0039-combination-sum) |
@@ -459,6 +460,7 @@ Solving DSA problems daily
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ashu0378/Leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Ashu0378/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ashu0378/Leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Ashu0378/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ashu0378/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -725,6 +727,7 @@ Solving DSA problems daily
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Ashu0378/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ashu0378/Leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Ashu0378/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
