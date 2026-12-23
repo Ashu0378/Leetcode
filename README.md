@@ -490,6 +490,7 @@ Solving DSA problems daily
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ashu0378/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Ashu0378/Leetcode/tree/master/0006-zigzag-conversion) |
+| [0010-regular-expression-matching](https://github.com/Ashu0378/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Ashu0378/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ashu0378/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Ashu0378/Leetcode/tree/master/0038-count-and-say) |
@@ -582,6 +583,7 @@ Solving DSA problems daily
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Ashu0378/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Ashu0378/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ashu0378/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/Ashu0378/Leetcode/tree/master/0045-jump-game-ii) |
@@ -906,6 +908,7 @@ Solving DSA problems daily
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Ashu0378/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/Ashu0378/Leetcode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Ashu0378/Leetcode/tree/master/0060-permutation-sequence) |
 | [0231-power-of-two](https://github.com/Ashu0378/Leetcode/tree/master/0231-power-of-two) |
