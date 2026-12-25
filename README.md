@@ -27,6 +27,7 @@ Solving DSA problems daily
 | [0079-word-search](https://github.com/Ashu0378/Leetcode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ashu0378/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Ashu0378/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/Ashu0378/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ashu0378/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/Ashu0378/Leetcode/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Ashu0378/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -470,6 +471,7 @@ Solving DSA problems daily
 | [0031-next-permutation](https://github.com/Ashu0378/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Ashu0378/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ashu0378/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/Ashu0378/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Ashu0378/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Ashu0378/Leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Ashu0378/Leetcode/tree/master/0392-is-subsequence) |
@@ -742,6 +744,7 @@ Solving DSA problems daily
 | [0015-3sum](https://github.com/Ashu0378/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ashu0378/Leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/Ashu0378/Leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Ashu0378/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ashu0378/Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Ashu0378/Leetcode/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/Ashu0378/Leetcode/tree/master/0229-majority-element-ii) |
